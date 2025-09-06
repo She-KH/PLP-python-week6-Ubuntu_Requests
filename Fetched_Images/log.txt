@@ -1,0 +1,19 @@
+Ubuntu Image Fetcher Log
+A mindful record of shared connections
+
+[2025-09-07 02:25:37] ✗ Connection error for python: Invalid URL 'python': No schema supplied. Perhaps you meant http://python?
+[2025-09-07 02:25:37] ✗ Connection error for -u: Invalid URL '-u': No schema supplied. Perhaps you meant http://-u?
+[2025-09-07 02:25:37] ✗ Connection error for "/home/hannah/plpAcademy/python/week6/assignment/libraries.py": Invalid URL '"/home/hannah/plpAcademy/python/week6/assignment/libraries.py"': No schema supplied. Perhaps you meant http://"/home/hannah/plpAcademy/python/week6/assignment/libraries.py"?
+[2025-09-07 02:28:48] ✗ Connection error for https://apod.nasa.gov/apod/image/1901/IC405_Abolfath_3952.jpg: 404 Client Error: Not Found for url: https://apod.nasa.gov/apod/image/1901/IC405_Abolfath_3952.jpg
+[2025-09-07 02:33:30] ✗ Connection error for Photo: Invalid URL 'Photo': No schema supplied. Perhaps you meant http://Photo?
+[2025-09-07 02:33:30] ✗ Connection error for by: Invalid URL 'by': No schema supplied. Perhaps you meant http://by?
+[2025-09-07 02:33:30] ✗ Connection error for Abhinav: Invalid URL 'Abhinav': No schema supplied. Perhaps you meant http://Abhinav?
+[2025-09-07 02:33:30] ✗ Connection error for Goswami: Invalid URL 'Goswami': No schema supplied. Perhaps you meant http://Goswami?
+[2025-09-07 02:33:30] ✗ Connection error for from: Invalid URL 'from': No schema supplied. Perhaps you meant http://from?
+[2025-09-07 02:33:30] ✗ Connection error for Pexels:: No connection adapters were found for 'Pexels:'
+[2025-09-07 02:33:31] ✗ Connection error for https://www.pexels.com/photo/sliced-cake-on-plate-291528/: 403 Client Error: Forbidden for url: https://www.pexels.com/photo/sliced-cake-on-plate-291528/
+[2025-09-07 02:35:43] ✗ Connection error for https://cdn.pixabay.com/photo/2017/01/20/00/30/mountains-1997284_1280.jpg: 403 Client Error: Forbidden for url: https://cdn.pixabay.com/photo/2017/01/20/00/30/mountains-1997284_1280.jpg
+[2025-09-07 02:37:04] ✗ Connection error for https://www.pexels.com/photo/sliced-cake-on-plate-291528/: 403 Client Error: Forbidden for url: https://www.pexels.com/photo/sliced-cake-on-plate-291528/
+[2025-09-07 02:37:51] ✓ Successfully fetched: 629050de_pexels-photo-291528.jpeg → Fetched_Images/629050de_pexels-photo-291528.jpeg
+[2025-09-07 02:40:23] ⚠ Skipped duplicate: 629050de_pexels-photo-291528.jpeg
+[2025-09-07 02:41:03] ✓ Successfully fetched: 04a7d106_pexels-photo-808941.jpeg → Fetched_Images/04a7d106_pexels-photo-808941.jpeg
